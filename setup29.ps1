@@ -41,7 +41,7 @@ foreach ($file in 'stock29.zip','jtreg.zip','msys.tar.zst') {
     if ($file -eq 'msys.tar.zst' -and (Test-Path '.tools/msys64/usr/bin/bash.exe')) { continue }
     if ($file -eq 'msys.tar.zst' -and (Get-Command 7z.exe -ErrorAction SilentlyContinue)) {
         # Older Windows tar versions cannot decompress zstd directly.
-        7z.exe x -y -o.tools $archive
+        7z.exe x -y '-o.tools' $archive
         if ($LASTEXITCODE) { throw 'MSYS2 decompression failed' }
         $archive = '.tools/msys.tar'
     }
