@@ -1,0 +1,8 @@
+/jdk-28+29/
+/jtreg/
+/JTwork/
+/JTreport/
+/stage29/
+/check29/
+/*.zip
+/*.log
