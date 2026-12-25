@@ -1,0 +1,38 @@
+name: Verify Windows x64 JDK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 180
+    env:
+      GIT_CONFIG_COUNT: '1'
+      GIT_CONFIG_KEY_0: core.longpaths
+      GIT_CONFIG_VALUE_0: 'true'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Build from a short path and test the extracted ZIP
+        shell: pwsh
+        run: |
+          $root = Join-Path $env:RUNNER_TEMP 'miko'
+          git checkout-index --all --prefix="$($root.Replace('\','/'))/"
+          if ($LASTEXITCODE) { throw 'Local checkout failed' }
+          Set-Location $root
+          ./rebuild29.ps1 -Jobs 4
+      - name: Save build and test logs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: windows-verification
+          path: |
+            ${{ runner.temp }}/miko/config.log
+            ${{ runner.temp }}/miko/build29.log
+            ${{ runner.temp }}/miko/JTwork/runtime/verifier/CFLH/TestVerify.jtr
+            ${{ runner.temp }}/miko/*.sha256

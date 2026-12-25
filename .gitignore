@@ -6,3 +6,5 @@
 /check29/
 /*.zip
 /*.log
+/.tools/
+/*.zip.sha256

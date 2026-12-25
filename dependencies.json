@@ -1,0 +1,77 @@
+[
+  {
+    "file": "stock29.zip",
+    "sha256": "74A0967C6EB4F92CFBE422FF3E14CCD8B9CB3FF06086FE454862E4E48F9342FF",
+    "url": "https://github.com/adoptium/temurin28-binaries/releases/download/jdk-28%2B29-ea-beta/OpenJDK28U-jdk_x64_windows_hotspot_28_29-ea.zip"
+  },
+  {
+    "file": "jtreg.zip",
+    "sha256": "BE022096EFAF34725067EC728C43BEE42CB73618EDE3E71B895B3D9B0C4E6924",
+    "url": "https://builds.shipilev.net/jtreg/jtreg-8.3%2B1.zip"
+  },
+  {
+    "file": "msys.tar.zst",
+    "sha256": "141780C768FA7EAA8C31A50EDD48CBCF3190380248423379694D7C0A445DBA43",
+    "url": "https://repo.msys2.org/distrib/x86_64/msys2-base-x86_64-20261216.tar.zst"
+  },
+  {
+    "file": "vs_BuildTools.exe",
+    "sha256": "83FD908A87523ED6430A7AB69473FF075EE55F04B69D7C6EE0CEE1B9A30AA2F0",
+    "url": "https://download.visualstudio.microsoft.com/download/pr/818333a1-5ddd-4c7f-90ab-8c5c9d9fe944/83fd908a87523ed6430a7ab69473ff075ee55f04b69d7c6ee0cee1b9a30aa2f0/vs_BuildTools.exe"
+  },
+  {
+    "file": "autoconf-wrapper-20261107-1-any.pkg.tar.zst",
+    "sha256": "6294D1D4EE4F71946068195862290CF6E19305D68E291F1AF330967291F97984",
+    "url": "https://repo.msys2.org/msys/x86_64/autoconf-wrapper-20261107-1-any.pkg.tar.zst"
+  },
+  {
+    "file": "autoconf2.69-2.69-4-any.pkg.tar.zst",
+    "sha256": "56B2DE8E53E46A88BB217A427C2F7B5671AC6400148681FB2089E9B7BE817364",
+    "url": "https://repo.msys2.org/msys/x86_64/autoconf2.69-2.69-4-any.pkg.tar.zst"
+  },
+  {
+    "file": "autoconf2.71-2.71-4-any.pkg.tar.zst",
+    "sha256": "55BE2B911BEAA0424D60FDCF206F2411A0EB24CB53E66A82964497EF8A4FAAC0",
+    "url": "https://repo.msys2.org/msys/x86_64/autoconf2.71-2.71-4-any.pkg.tar.zst"
+  },
+  {
+    "file": "autoconf2.72-2.72-4-any.pkg.tar.zst",
+    "sha256": "65B3A37EDF8BB4221D38DB910CE1ACC1ED879C7BCBA33FAA058066D06D35E7B0",
+    "url": "https://repo.msys2.org/msys/x86_64/autoconf2.72-2.72-4-any.pkg.tar.zst"
+  },
+  {
+    "file": "autoconf2.73-2.73-1-any.pkg.tar.zst",
+    "sha256": "716D0542DC12A481F1C2D5574F17F1470EB9D3226CF6E206D4E243C12FA95E1A",
+    "url": "https://repo.msys2.org/msys/x86_64/autoconf2.73-2.73-1-any.pkg.tar.zst"
+  },
+  {
+    "file": "diffutils-3.12-1-x86_64.pkg.tar.zst",
+    "sha256": "7902C8CE3D4DD69A0F5E98DC9D5C83C17B23314BA486169DB57EF6E2835CE3B6",
+    "url": "https://repo.msys2.org/msys/x86_64/diffutils-3.12-1-x86_64.pkg.tar.zst"
+  },
+  {
+    "file": "m4-1.4.21-1-x86_64.pkg.tar.zst",
+    "sha256": "B561E8871C7599502D9FAE7196EE965B3FED3D7AF09154EB8D2F5E4D9E5E5106",
+    "url": "https://repo.msys2.org/msys/x86_64/m4-1.4.21-1-x86_64.pkg.tar.zst"
+  },
+  {
+    "file": "make-4.4.1-3-x86_64.pkg.tar.zst",
+    "sha256": "AF0BDBA17F06FE037F0194069ADAA31A8FE45F1A11381501896AEA1FAE37BD5D",
+    "url": "https://repo.msys2.org/msys/x86_64/make-4.4.1-3-x86_64.pkg.tar.zst"
+  },
+  {
+    "file": "perl-5.44.0-1-x86_64.pkg.tar.zst",
+    "sha256": "AC867944AE3BA31D50893ACF8E77D03584CD8756A61D89778B8C8DB8835E420B",
+    "url": "https://repo.msys2.org/msys/x86_64/perl-5.44.0-1-x86_64.pkg.tar.zst"
+  },
+  {
+    "file": "unzip-6.0-7-x86_64.pkg.tar.zst",
+    "sha256": "24B1DB2C9511A002F500666B8077262E9C0F3F7FCCC2BF5CCEFA02095ECE16FD",
+    "url": "https://repo.msys2.org/msys/x86_64/unzip-6.0-7-x86_64.pkg.tar.zst"
+  },
+  {
+    "file": "zip-3.0-5-x86_64.pkg.tar.zst",
+    "sha256": "874E20BF625FBE577949444FAF30AB9A725DBD4886EC9BFF26459152DA7F831C",
+    "url": "https://repo.msys2.org/msys/x86_64/zip-3.0-5-x86_64.pkg.tar.zst"
+  }
+]

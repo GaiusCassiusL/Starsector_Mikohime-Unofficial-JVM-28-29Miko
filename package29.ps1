@@ -15,3 +15,4 @@ foreach($file in $files){
 Get-Content "check29/$name/release" | Where-Object {$_ -notmatch '^MODULES'}
 Get-FileHash "$name.zip" | Format-List
 & ./verify29.ps1 "check29/$name"
+"$((Get-FileHash "$name.zip").Hash.ToLowerInvariant())  $name.zip" | Set-Content -Encoding ascii "$name.zip.sha256"
